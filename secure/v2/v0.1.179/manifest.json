@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.179",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.179/dryfire-p4-0.1.179-rev1.dfu",
+      "size": 1315328,
+      "sha256": "df794637efe4cafcaf6d9d8bbb60961d53affb09acfd7e8ef43ac1044a395610",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.179/dryfire-p4-0.1.179-rev3.dfu",
+      "size": 1315328,
+      "sha256": "40643a6bcd2f1dcf1e90ecd0116782d80309281b991b062e22bdfe67c7efc5b9",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": true,
+  "notes": "Secure update service (step 1 of 2).",
+  "source_commit": "cd0b6030ff135b77ddbb7f67be220895fad43035"
+}
