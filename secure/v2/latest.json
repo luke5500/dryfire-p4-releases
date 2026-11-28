@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.180",
+  "version": "0.1.181",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.180/dryfire-p4-0.1.180-rev1.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.181/dryfire-p4-0.1.181-rev1.dfu",
       "size": 6230528,
-      "sha256": "6cc7a7c379c9f556035957aca46a870ffdd7dd56e3adaa8e88645345fec14440",
+      "sha256": "889dfbc7f15e52b7270b468f86820c098ddf7324748cdd201073e04d330052df",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.180/dryfire-p4-0.1.180-rev3.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.181/dryfire-p4-0.1.181-rev3.dfu",
       "size": 6230528,
-      "sha256": "7e32b1e718b105c596b6671b081ece751aae7a73ccbbc50d8a0662640ea783d2",
+      "sha256": "9d98dc887c17df875a9c662f6a1d42d5a45a1ac04c66c7bb696c09983d2be010",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -29,5 +29,5 @@
   },
   "update_bridge": false,
   "notes": "Secured P4 firmware with bounded-memory updates for both revisions.",
-  "source_commit": "cd0b6030ff135b77ddbb7f67be220895fad43035"
+  "source_commit": "54ae7837b3d77ee8d7016af0598362ad09d7dd31"
 }
