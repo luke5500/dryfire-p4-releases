@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.187",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.187/dryfire-p4-0.1.187-rev1.dfu",
+      "size": 6230528,
+      "sha256": "0514b7c20982e969bfbd59d4677be761cb04d2edd31c4278e795e5fbce54c761",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.187/dryfire-p4-0.1.187-rev3.dfu",
+      "size": 6230528,
+      "sha256": "ddc234a69ffeda07e8fb7fcfc1f882496bb0b2251594cbef2abee88a9daaaf0d",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "X-Pod branding and recovery/leaderboard UI fixes; improved licence validation and diagnostic logging. Memory settings unchanged.",
+  "source_commit": "3a57a39b2fbfe5714c33a30db877f5d432e8c964"
+}
