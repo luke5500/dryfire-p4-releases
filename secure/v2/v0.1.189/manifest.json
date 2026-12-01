@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.189",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.189/dryfire-p4-0.1.189-rev1.dfu",
+      "size": 6230528,
+      "sha256": "7ef045ad60d520298b329518a11d2fec594f27b9e9fd60a353c1ef5d258221ab",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.189/dryfire-p4-0.1.189-rev3.dfu",
+      "size": 6230528,
+      "sha256": "a444355e147600a99ff27766fd28345549ad2c43629047cdb4581f622da63093",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Measured USPSA cardboard labels, corrected head alignment and a 3 px warning tolerance for hand-placed labels. Other targets and memory settings unchanged.",
+  "source_commit": "fbe5257d807351f903e0a914899962379f05fb8d"
+}
