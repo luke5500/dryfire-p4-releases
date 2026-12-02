@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.192",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.192/dryfire-p4-0.1.192-rev1.dfu",
+      "size": 6230528,
+      "sha256": "3d784d761abd9bb9ea1392997231845e201e5bf909346f39fa8a3f21a4f84038",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.192/dryfire-p4-0.1.192-rev3.dfu",
+      "size": 6230528,
+      "sha256": "c5863782685d5153bff02e2907addae143daf4583637788507e1fd67d637b917",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Timed courses automatically finish three seconds after par, allowing late shots without needing Stop. Untimed drills, scoring boundaries and memory settings unchanged.",
+  "source_commit": "712796a38f668d950972ba7bfd4154627f2e4545"
+}
