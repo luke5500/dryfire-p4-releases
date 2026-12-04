@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.194",
+  "version": "0.1.198",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.194/dryfire-p4-0.1.194-rev1.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev1.dfu",
       "size": 6230528,
-      "sha256": "928bd439be896e36f6933b0fa2d98d878e18274d5bff5188aaeefc0c2b5accd8",
+      "sha256": "d19d89de31313c55afb040e9ba856f2b707fe266b5d273e8c6487367f82cb4e5",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.194/dryfire-p4-0.1.194-rev3.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev3.dfu",
       "size": 6230528,
-      "sha256": "cc18bd567eed486c94ba25488e72271ea5f9cf9e3f693731f1175ffdc89e7487",
+      "sha256": "b85f5f98bf4e8a1c8fdb3f906b5289cf542c68b473aedc88c471ef737e4d79ea",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -28,6 +28,6 @@
     }
   },
   "update_bridge": false,
-  "notes": "Low-light calibration recovers through overlapping native-resolution marker searches; fewer temporary RGB allocations and clearer diagnostics. Memory settings, preview and tracking unchanged.",
-  "source_commit": "7eeac2e7c3c0e5140602083b4b9d88ebdfb59c31"
+  "notes": "Clearer camera guidance; firmware, scoring and history safeguards; verified duplicate updates skip rewriting and restarting. Memory settings unchanged.",
+  "source_commit": "0412014375c9ddda93bf5d19eadbf149f43081ab"
 }
