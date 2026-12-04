@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.198",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev1.dfu",
+      "size": 6230528,
+      "sha256": "d19d89de31313c55afb040e9ba856f2b707fe266b5d273e8c6487367f82cb4e5",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev3.dfu",
+      "size": 6230528,
+      "sha256": "b85f5f98bf4e8a1c8fdb3f906b5289cf542c68b473aedc88c471ef737e4d79ea",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Clearer camera guidance; firmware, scoring and history safeguards; verified duplicate updates skip rewriting and restarting. Memory settings unchanged.",
+  "source_commit": "0412014375c9ddda93bf5d19eadbf149f43081ab"
+}
