@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.198",
+  "version": "0.1.200",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev1.dfu",
-      "size": 6230528,
-      "sha256": "d19d89de31313c55afb040e9ba856f2b707fe266b5d273e8c6487367f82cb4e5",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.200/dryfire-p4-0.1.200-rev1.dfu",
+      "size": 6296064,
+      "sha256": "01f984b77afc7849c6f7d8471a5fc406d20818c49bb51276c2405151598cd5e2",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.198/dryfire-p4-0.1.198-rev3.dfu",
-      "size": 6230528,
-      "sha256": "b85f5f98bf4e8a1c8fdb3f906b5289cf542c68b473aedc88c471ef737e4d79ea",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.200/dryfire-p4-0.1.200-rev3.dfu",
+      "size": 6296064,
+      "sha256": "3d1dba13d48778363a90eb2fe25ccfd19008ce2706dc457e08dea1b0550b156f",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -28,6 +28,6 @@
     }
   },
   "update_bridge": false,
-  "notes": "Clearer camera guidance; firmware, scoring and history safeguards; verified duplicate updates skip rewriting and restarting. Memory settings unchanged.",
-  "source_commit": "0412014375c9ddda93bf5d19eadbf149f43081ab"
+  "notes": "Reliable Update all targets with preparation, transfer and restart progress; faster bulk course deletion. Memory settings unchanged.",
+  "source_commit": "de9a722dec3f78c9187b0e37d0db5d99c8456c2e"
 }
