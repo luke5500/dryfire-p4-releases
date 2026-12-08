@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.205",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.205/dryfire-p4-0.1.205-rev1.dfu",
+      "size": 6296064,
+      "sha256": "b02abee1d33821d6bb61311a9eb6d2219aa820bf5d21aa0e9d8160c5c384327b",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.205/dryfire-p4-0.1.205-rev3.dfu",
+      "size": 6296064,
+      "sha256": "54b9d27e23c100caa4361cb2c4f4007bb3b0719b47d8d585c4aa171b610682c6",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Faster calibration with focused final verification and full-search fallback; improved USPSA cardboard alignment, lighting and calibration progress. Memory settings unchanged.",
+  "source_commit": "128a572d75994935057351ddca2c9107932bca97"
+}
