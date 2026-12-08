@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.200",
+  "version": "0.1.205",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.200/dryfire-p4-0.1.200-rev1.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.205/dryfire-p4-0.1.205-rev1.dfu",
       "size": 6296064,
-      "sha256": "01f984b77afc7849c6f7d8471a5fc406d20818c49bb51276c2405151598cd5e2",
+      "sha256": "b02abee1d33821d6bb61311a9eb6d2219aa820bf5d21aa0e9d8160c5c384327b",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.200/dryfire-p4-0.1.200-rev3.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.205/dryfire-p4-0.1.205-rev3.dfu",
       "size": 6296064,
-      "sha256": "3d1dba13d48778363a90eb2fe25ccfd19008ce2706dc457e08dea1b0550b156f",
+      "sha256": "54b9d27e23c100caa4361cb2c4f4007bb3b0719b47d8d585c4aa171b610682c6",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -28,6 +28,6 @@
     }
   },
   "update_bridge": false,
-  "notes": "Reliable Update all targets with preparation, transfer and restart progress; faster bulk course deletion. Memory settings unchanged.",
-  "source_commit": "de9a722dec3f78c9187b0e37d0db5d99c8456c2e"
+  "notes": "Faster calibration with focused final verification and full-search fallback; improved USPSA cardboard alignment, lighting and calibration progress. Memory settings unchanged.",
+  "source_commit": "128a572d75994935057351ddca2c9107932bca97"
 }
