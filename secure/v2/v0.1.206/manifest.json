@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.206",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.206/dryfire-p4-0.1.206-rev1.dfu",
+      "size": 6296064,
+      "sha256": "6f6fff13a70da59b91c71e9bbbaf87cc374713a1722ac0dac80b8dd474912a63",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.206/dryfire-p4-0.1.206-rev3.dfu",
+      "size": 6296064,
+      "sha256": "80ae6b2a6546f2f534ddfbd181d6bd09e7a1e5b78c14ca74f2d13cdc462c4a9d",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Full-size printed USPSA silhouette refinement improves head and body alignment after marker identification, with guarded fallback. Includes the faster focused calibration and prior fixes. Memory settings unchanged.",
+  "source_commit": "a130bce37e0e200c3b76e9ee1d6d7474b77a3df5"
+}
