@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.210",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.210/dryfire-p4-0.1.210-rev1.dfu",
+      "size": 6296064,
+      "sha256": "c86a0b903926872f4cdf40f1628fd6e69df589d6185b6793d66da948c52861fe",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.210/dryfire-p4-0.1.210-rev3.dfu",
+      "size": 6296064,
+      "sha256": "0753fbc67ceffc482f8869ad671314ef4c0f8ec59fb320c5a6a087f6ac98d8c9",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Cardboard calibration now uses all four stickers when the outline cannot be verified and the marker fit passes checks. The camera page flags reduced accuracy. Includes improved edge checks and high-gain averaging.",
+  "source_commit": "b629a9300bf2b3eae7bf9a3b383961654756722f"
+}
