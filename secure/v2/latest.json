@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.211",
+  "version": "0.1.216",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.211/dryfire-p4-0.1.211-rev1.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.216/dryfire-p4-0.1.216-rev1.dfu",
       "size": 6296064,
-      "sha256": "69d8368f09b4002043a96fb7fd9359788dc0b42c9acae0c35db3a80a71cc2fa4",
+      "sha256": "3c612d5eebaddd777ace2cd26b383da0e810f9a7dc473fa1951f9a6f7c734f29",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.211/dryfire-p4-0.1.211-rev3.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.216/dryfire-p4-0.1.216-rev3.dfu",
       "size": 6296064,
-      "sha256": "d4487788f8ea6ed0e0e50c0f592f4ead7ca8067653827be8615bd97c3a855973",
+      "sha256": "567ef478702004c07e542487f9fdc9e08878e07bcea05b9c981d2ecc041565c7",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -28,6 +28,6 @@
     }
   },
   "update_bridge": false,
-  "notes": "Cardboard calibration now uses all four stickers when the outline cannot be verified and the marker fit passes checks. The camera page explains how to verify sticker alignment. Includes improved edge checks and high-gain averaging.",
-  "source_commit": "51ae53e89239bc93dc797da3778062f6b150d3d8"
+  "notes": "Improves automatic exposure in backlit rooms and camera calibration in uneven light. After successful calibration, the full standby interval begins when the camera is ready.",
+  "source_commit": "73877cb7d0b7365758cfffd410ecd74d387e10c2"
 }
