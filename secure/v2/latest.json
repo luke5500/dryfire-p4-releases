@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "0.1.217",
+  "version": "0.1.222",
   "variants": {
     "rev1": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.217/dryfire-p4-0.1.217-rev1.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.222/dryfire-p4-0.1.222-rev1.dfu",
       "size": 6296064,
-      "sha256": "cfb75d291ac336c6d75ffbdb31dfdd597e23a07ae2bb5805ca445491ea477b44",
+      "sha256": "acf8c529387cea9fe1787c672d25fdf86e09f871e402135e40afa1a28448ab83",
       "chip_revision_min": 100,
       "chip_revision_max": 199,
       "minimum_layout": 4,
@@ -15,9 +15,9 @@
       "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
     },
     "rev3": {
-      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.217/dryfire-p4-0.1.217-rev3.dfu",
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.222/dryfire-p4-0.1.222-rev3.dfu",
       "size": 6296064,
-      "sha256": "3be083fbfdae40b5d9ef73d446c837a3300c851a22503adb32b84daf9652ed0a",
+      "sha256": "1f2ea4f8e64b50002dd9348b48ff69a981c45a52fea4443248f4e56d484c2f97",
       "chip_revision_min": 301,
       "chip_revision_max": 399,
       "minimum_layout": 4,
@@ -28,6 +28,6 @@
     }
   },
   "update_bridge": false,
-  "notes": "Automatic calibration now averages eight frames at every gain setting. This reduces image noise and can shorten calibration in dim rooms. Live preview and tracking are unchanged.",
-  "source_commit": "635908bf4d883d04b6e1ae4dafc5ea4cabceef85"
+  "notes": "Faster scoreboard updates during longer shared sessions. The Bill Drill timer now defaults to 3 seconds. Existing saved timer preferences are preserved. Refresh the Match page after updating all participating pods.",
+  "source_commit": "f47483845a129d173007982f40029342aca9be3d"
 }
