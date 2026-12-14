@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "version": "0.1.225",
+  "variants": {
+    "rev1": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.225/dryfire-p4-0.1.225-rev1.dfu",
+      "size": 6296064,
+      "sha256": "9c150b0e61760c5213c8d0bc215c17175f80b557719b3a544d4e8a414c29791d",
+      "chip_revision_min": 100,
+      "chip_revision_max": 199,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    },
+    "rev3": {
+      "url": "https://github.com/luke5500/dryfire-p4-releases/releases/download/v0.1.225/dryfire-p4-0.1.225-rev3.dfu",
+      "size": 6296064,
+      "sha256": "77533d4c768ae3281904b560e52e79f930cbf79d6735366b58c1f2a294ccf1aa",
+      "chip_revision_min": 301,
+      "chip_revision_max": 399,
+      "minimum_layout": 4,
+      "security_profile": "secure-production-v1",
+      "package_format": "esp-ecc256-rsa3072-v1",
+      "transport_key_id": "3ea72f9300a398d0332e0a4141e41ab88f777393cfb679455361124afe1aafe4",
+      "signer_id": "9d5d1ac2cf5b7c8c8ec2abac23a2b293bf98928819b1469337008b51d90050fb"
+    }
+  },
+  "update_bridge": false,
+  "notes": "Prioritizes sound feedback during scoreboard updates. Each pod keeps its camera orientation. Update all participating pods and refresh the Match page.",
+  "source_commit": "ad128abe3561cc91cb500e70d69c6b847360628a"
+}
